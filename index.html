@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>s1 exam result</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', Arial, sans-serif;
+}
+
+/* Top bar */
+
+.topbar{
+background:#1f66b1;
+color:white;
+padding:10px 20px;
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+}
+
+.topbar ul{
+display:flex;
+flex-wrap:wrap;
+list-style:none;
+gap:15px;
+font-size:14px;
+}
+
+/* Navigation bar */
+
+.navbar{
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+border-bottom:1px solid #ddd;
+}
+
+.navbar ul{
+display:flex;
+flex-wrap:wrap;
+list-style:none;
+gap:15px;
+font-size:14px;
+}
+
+/* Banner */
+
+.banner{
+background:url('banner.jpg') center/cover;
+height:150px;
+display:flex;
+align-items:center;
+padding-left:30px;
+color:white;
+font-size:26px;
+font-weight:bold;
+}
+
+/* Layout */
+
+.container{
+display:flex;
+gap:20px;
+padding:20px;
+flex-wrap:wrap;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:250px;
+border:1px solid #ddd;
+}
+
+.sidebar ul{
+list-style:none;
+}
+
+.sidebar li{
+padding:15px;
+border-bottom:1px solid #eee;
+cursor:pointer;
+}
+
+.sidebar li:hover{
+background:#f2f2f2;
+}
+
+/* Content */
+
+.content{
+flex:1;
+min-width:280px;
+}
+
+/* Result box */
+
+.result-box{
+border:1px solid #ddd;
+border-radius:5px;
+width:100%;
+}
+
+.result-header{
+background:#f3f3f3;
+padding:12px;
+border-bottom:1px solid #ddd;
+font-weight:bold;
+font-size:18px;
+}
+
+/* Form styling */
+
+.result-body{
+padding:30px;
+}
+
+.result-form{
+max-width:350px;
+margin:auto;
+width:100%;
+}
+
+.form-row{
+display:flex;
+flex-direction:column;
+margin-bottom:18px;
+}
+
+.form-row label{
+margin-bottom:6px;
+font-size:15px;
+font-weight:600;
+color:#333;
+}
+
+.form-row input{
+padding:10px;
+border:1px solid #bbb;
+border-radius:4px;
+font-size:14px;
+}
+
+.form-row input:focus{
+border-color:#1f66b1;
+outline:none;
+box-shadow:0 0 4px rgba(31,102,177,0.5);
+}
+
+/* Captcha */
+
+.captcha-box{
+display:flex;
+align-items:center;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.captcha-box img{
+border:1px solid #ccc;
+height:40px;
+}
+
+/* Button */
+
+button{
+background:#1f66b1;
+color:white;
+border:none;
+padding:12px;
+border-radius:4px;
+cursor:pointer;
+font-weight:bold;
+font-size:15px;
+}
+
+button:hover{
+background:#154b87;
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE SECTION */
+/* ========================= */
+
+@media (max-width: 768px){
+
+.navbar{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.navbar ul{
+margin-top:10px;
+}
+
+.container{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+}
+
+.banner{
+font-size:22px;
+padding-left:20px;
+}
+
+.result-body{
+padding:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+<ul>
+<li>Events</li>
+<li>Announcements</li>
+<li>Mandatory Disclosures</li>
+<li>Gallery</li>
+<li>Tenders</li>
+<li>Contact us</li>
+</ul>
+<div>English</div>
+</div>
+
+<div class="navbar">
+<h3>APJ Abdul Kalam Technological University</h3>
+
+<ul>
+<li>Home</li>
+<li>University</li>
+<li>People</li>
+<li>Affiliation</li>
+<li>Academics</li>
+<li><b style="color:#d0005c;">Examination</b></li>
+<li>Research</li>
+<li>IQAC</li>
+<li>RTI</li>
+</ul>
+</div>
+
+<div class="banner">
+Exam › RESULT
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<ul>
+<li>Timetable</li>
+<li>Norms And Rules</li>
+<li>Notification</li>
+<li>FAQ</li>
+</ul>
+</div>
+
+<div class="content">
+
+<div class="result-box">
+
+<div class="result-header">
+Examination Results
+</div>
+
+<div class="result-body">
+
+<form class="result-form" action="result.html" method="get">
+
+<div class="form-row">
+<label>Register Number</label>
+<input type="text" placeholder="Enter Register Number" required>
+</div>
+
+<div class="form-row">
+<label>Date of Birth</label>
+<input type="date" required>
+</div>
+
+<div class="form-row">
+<label>Enter Captcha</label>
+
+<div class="captcha-box">
+<img src="cap.png">
+<input type="text" placeholder="Enter Captcha" required>
+</div>
+
+</div>
+
+<div class="form-row">
+<button type="submit">Submit</button>
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
